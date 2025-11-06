@@ -1,0 +1,45 @@
+  table {
+    border-collapse: collapse;
+    margin: 30px auto;
+  }
+
+  td {
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    vertical-align: middle;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    border: 1px solid #000;
+    background-color: white;
+  }
+
+  /* 🔹 Betűk és számok a széleken – nincs border */
+  tr:first-child td,          /* felső sor */
+  tr:last-child td,           /* alsó sor */
+  td:first-child,             /* bal oszlop */
+  td:last-child {             /* jobb oszlop */
+    border: none;
+    background: none;
+    font-weight: normal;
+  }
+  
+
+  /* 🔹 De ne színezze a jelölő cellákat */
+  tr:first-child td,
+  tr:last-child td,
+  td:first-child,
+  td:last-child {
+    background-color: lightgray;
+  }
+td:nth-child(2){
+background-color: gray;
+
+
+}
+th{
+background-color: lightgray;
+
+}
+
+  
